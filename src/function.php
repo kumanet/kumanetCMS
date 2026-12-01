@@ -3,7 +3,7 @@
  * ku-ma.net CMS 
  *
  * ファンクション
- * <br>
+ * 
  * 各ドメイン共通設定
  *
  * @author Nobuyuki Kumakura
