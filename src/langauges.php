@@ -3,7 +3,7 @@
  * ku-ma.net CMS 
  *
  * 言語の定義
- * <br>
+ * 
  * クマネットの独自設定あり
  *
  * @author Nobuyuki Kumakura
