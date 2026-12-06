@@ -44,7 +44,7 @@ $levelContentsInfoCategory = 2;
 
 /**
  * 言語コード
- * <br>
+ * 
  * 多言語ページ用。初期値設定
  *　
  *　@var string 日本語ja
