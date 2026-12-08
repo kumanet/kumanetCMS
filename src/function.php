@@ -342,7 +342,7 @@ function directoryNameAddress($addressDataArray){
 
 /*
  * sqlselect用にディレクトリ名を取得する。カテゴリ名は取得しない。最後にスラッシュはつける。
- * <br>
+ * 
  * 外国語対応済み
  * 
  * @param array $addressDataArray アドレス(ドメイン以下のファイル名)の配列
